@@ -1,0 +1,6 @@
+{
+  "name": "Personal Portfolio",
+  "description": "An interactive, highly polished professional portfolio showcasing projects, skills, education, experience, and a customizable resume generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
